@@ -1,0 +1,122 @@
+:root {
+  --bg: #eef4f1;
+  --card: #ffffff;
+  --text: #14261f;
+  --main: #0f6b50;
+  --bad: #b3261e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+main {
+  max-width: 34rem;
+  margin: auto;
+  padding: 1rem;
+}
+
+h1 {
+  color: var(--main);
+  margin-bottom: 0;
+}
+
+h2 {
+  font-size: 1.15rem;
+  margin: 0 0 .5rem;
+}
+
+section {
+  background: var(--card);
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: .6rem;
+}
+
+input, select, button {
+  font: inherit;
+  padding: .5rem;
+  border-radius: 6px;
+  border: 1px solid #9bb5aa;
+}
+
+label input, label select {
+  display: block;
+  width: 100%;
+}
+
+button {
+  background: var(--main);
+  color: white;
+  border: 0;
+  cursor: pointer;
+}
+
+.row {
+  display: flex;
+  gap: .5rem;
+}
+
+.row input {
+  flex: 1;
+  min-width: 0;
+}
+
+fieldset {
+  border: 1px solid #9bb5aa;
+  border-radius: 6px;
+  margin: 0 0 .8rem;
+}
+
+fieldset label {
+  display: inline-block;
+  margin: 0 1rem 0 0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: .3rem 0;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+
+.chips li {
+  background: var(--bg);
+  padding: .2rem .7rem;
+  border-radius: 99px;
+}
+
+.positive {
+  color: var(--main);
+}
+
+.negative, #error {
+  color: var(--bad);
+}
+
+#reset {
+  background: var(--bad);
+}
